@@ -33,6 +33,8 @@ autoreconf -i -f
 ./configure --prefix=/usr --enable-cam-support --enable-scam-support     
 make    
 make install    
+    
+sudo apt-get install vlc
 ### MuMuDVB Configuration File Sample
 
 
