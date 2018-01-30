@@ -10,5 +10,6 @@ sudo make distclean
 sudo make -j4    
 sudo make install   
 reboot   
+### Firmware 
 
 
