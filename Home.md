@@ -1,5 +1,5 @@
 # Gotech MK610 DVB S/S2 PCIe Card User Guide
-## Quick Start
+## 1. Quick Start
 This open source Linux driver for MK610 card is based on [ljalves](https://github.com/ljalves/media_build)'s work.   
 You can also reference to [this link](https://github.com/tbsdtv/linux_media/wiki).
 ### Downloading & Installation 
@@ -14,4 +14,21 @@ reboot
 ### Firmware 
 wget  https://github.com/EMFPGA/Firmware/blob/master/dvb-fe-mxl5xx.fw    
 sudo cp dvb-fe-mxl5xx.fw /lib/firmware/
+## 2. How to Use MuMuDVB & VLC   
+apt-get install git subversion make gcc libtool gettext dvb-apps   
+git clone https://code.videolan.org/videolan/libdvbcsa.git     
+sudo apt-get install dh-autoreconf     
+cd libdvbcsa    
+./bootstrap    
+sudo ./configure --prefix=/usr    
+sudo make    
+sudo make install     
+
+
+
+
+
+
+
+
 
