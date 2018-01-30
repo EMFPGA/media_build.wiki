@@ -1,4 +1,6 @@
-# Gotech MK610 DVB S/S2 PCIe Card User Guide
+# Gotech MK610 DVB S/S2 PCIe Card User Guide     
+## 0. Hardware     
+
 ## 1. Quick Start
 This open source Linux driver for MK610 card is based on [ljalves](https://github.com/ljalves/media_build)'s work.   
 You can also reference to [this link](https://github.com/tbsdtv/linux_media/wiki).
