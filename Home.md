@@ -22,7 +22,14 @@ cd libdvbcsa
 ./bootstrap    
 sudo ./configure --prefix=/usr    
 sudo make    
-sudo make install     
+sudo make install 
+//download mumudvb    
+git clone git://github.com/braice/MuMuDVB.git    
+cd MuMuDVB   
+autoreconf -i -f    
+./configure --prefix=/usr --enable-cam-support --enable-scam-support     
+make    
+make install    
 
 
 
