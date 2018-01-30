@@ -33,7 +33,7 @@ autoreconf -i -f
 ./configure --prefix=/usr --enable-cam-support --enable-scam-support     
 make    
 make install    
-### MuMuDVB Configuration File
+### MuMuDVB Configuration File Sample
 
 
 
