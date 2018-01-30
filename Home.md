@@ -11,5 +11,6 @@ sudo make -j4
 sudo make install   
 reboot   
 ### Firmware 
-wget  Firmware/dvb-fe-mxl5xx.fw 
+wget  https://github.com/EMFPGA/Firmware/blob/master/dvb-fe-mxl5xx.fw    
+sudo cp dvb-fe-mxl5xx.fw /lib/firmware/
 
