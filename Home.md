@@ -2,4 +2,13 @@
 ## Quick Start
 This open source Linux driver for MK610 card is based on [ljalves](https://github.com/ljalves/media_build)'s work.
 ### Downloading & Installation 
-git clone https://github.com/emfpga/media_build.git
+git clone https://github.com/emfpga/media_build.git    
+git clone --depth=1 https://github.com/emfpga/linux_media.git -b latest ./media      
+cd media_build      
+sudo make dir DIR=../media    
+sudo make distclean    
+sudo make -j4    
+sudo make install   
+reboot   
+
+
