@@ -23,7 +23,7 @@ cd libdvbcsa
 sudo ./configure --prefix=/usr    
 sudo make    
 sudo make install     
-//download mumudvb    
+  
 git clone git://github.com/braice/MuMuDVB.git    
 cd MuMuDVB   
 autoreconf -i -f    
