@@ -11,5 +11,5 @@ sudo make -j4
 sudo make install   
 reboot   
 ### Firmware 
-
+wget  Firmware/dvb-fe-mxl5xx.fw 
 
