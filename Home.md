@@ -16,7 +16,8 @@ reboot
 ### Firmware 
 wget  https://github.com/EMFPGA/Firmware/blob/master/dvb-fe-mxl5xx.fw    
 sudo cp dvb-fe-mxl5xx.fw /lib/firmware/
-## 2. How to Use MuMuDVB & VLC   
+## 2. How to Use MuMuDVB & VLC 
+### Installation  
 apt-get install git subversion make gcc libtool gettext dvb-apps   
 git clone https://code.videolan.org/videolan/libdvbcsa.git     
 sudo apt-get install dh-autoreconf     
@@ -32,6 +33,7 @@ autoreconf -i -f
 ./configure --prefix=/usr --enable-cam-support --enable-scam-support     
 make    
 make install    
+### MuMuDVB Configuration File
 
 
 
