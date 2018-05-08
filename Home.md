@@ -2,7 +2,8 @@
 ## 0. Features     
 ▶ integrated with 4 tuners and 8 demods for simultaneously receiving signal from 8 transponders   
 ▶ support of up to 10 HM610 PCIe cards in one mainboard   
-▶ PCIe 2.0 X 1 lane both support 5.0Gb/s for Tx/Rx    
+▶ PCIe 2.0 X 1 lane   
+   
 ## 1. Quick Start
 The Linux driver for HM610 card is based on [ljalves](https://github.com/ljalves/media_build)'s work.   
 You can also reference to [this link](https://github.com/tbsdtv/linux_media/wiki).
