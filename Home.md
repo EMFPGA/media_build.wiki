@@ -1,5 +1,6 @@
 # HM610 DVB S/S2 PCIe Card User Guide     
-## 0. Hardware     
+## 0. Features     
+▶ four DVB S/S2 inputs with four tuners and eight demods
 
 ## 1. Quick Start
 The Linux driver for HM610 card is based on [ljalves](https://github.com/ljalves/media_build)'s work.   
