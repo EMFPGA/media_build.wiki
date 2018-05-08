@@ -6,8 +6,8 @@
 ▶ open source linux driver   
    
 ## 1. Quick Start
-The Linux driver for HM610 card is based on [ljalves](https://github.com/ljalves/media_build)'s work.   
-You can also reference to [this link](https://github.com/tbsdtv/linux_media/wiki).    
+The Linux driver for HM610 card is based on [ljalves](https://github.com/ljalves/media_build)'s work   
+You can also reference to [this link](https://github.com/tbsdtv/linux_media/wiki)    
 For any feedback please contact 380572278@qq.com
 ### Downloading & Installation 
 git clone https://github.com/emfpga/media_build.git    
