@@ -16,10 +16,13 @@ sudo make dir DIR=../media
 sudo make distclean    
 sudo make -j4    
 sudo make install   
-reboot   
+   
 ### Firmware 
 wget  https://github.com/EMFPGA/Firmware/blob/master/dvb-fe-mxl5xx.fw    
 sudo cp dvb-fe-mxl5xx.fw /lib/firmware/
+
+reboot
+
 ## 2. How to Use MuMuDVB & VLC 
 ### Installation  
 apt-get install git subversion make gcc libtool gettext dvb-apps   
