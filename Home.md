@@ -43,7 +43,7 @@ make
 make install    
     
 sudo apt-get install vlc
-## 3. Hardware Setup
+
 
 
 
