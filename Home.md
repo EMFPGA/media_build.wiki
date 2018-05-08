@@ -26,7 +26,7 @@ reboot
 
 ## 2. How to Use MuMuDVB & VLC 
 ### Installation   
-info: the following procdure was verifiered with UBUNTU 14.04 and later
+###info: the following procdure was verifiered with UBUNTU 14.04 and later      
 apt-get install git subversion make gcc libtool gettext dvb-apps   
 git clone https://code.videolan.org/videolan/libdvbcsa.git     
 sudo apt-get install dh-autoreconf     
