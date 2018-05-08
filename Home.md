@@ -1,7 +1,7 @@
 # HM610 DVB S/S2 PCIe Card User Guide     
 ## 0. Features     
-▶ integrated with 4 tuners and 8 demods for simultaneously receiving signal from 8 transponders
-▶ support of up to 10 HM610 PCIe cards in one manboard
+▶ integrated with 4 tuners and 8 demods for simultaneously receiving signal from 8 transponders   
+▶ support of up to 10 HM610 PCIe cards in one manboard   
 ▶ PCIe 2.0 X 1 lane support both 5.0Gb/s
 ## 1. Quick Start
 The Linux driver for HM610 card is based on [ljalves](https://github.com/ljalves/media_build)'s work.   
